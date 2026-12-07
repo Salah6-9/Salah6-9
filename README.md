@@ -1,118 +1,117 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Salah Eddine Djilali, Computer Network Technician and CS student" width="100%">
+<img src="assets/banner.svg" alt="Salah Eddine Djilali, Computer Network Technician, C++ and Django developer" width="100%">
 
 <br>
 
-**[about](#-about)** &nbsp;·&nbsp; **[stack](#-stack)** &nbsp;·&nbsp; **[projects](#-projects)** &nbsp;·&nbsp; **[path](#-path)** &nbsp;·&nbsp; **[contact](#-contact)**
+**[About](#about)** &nbsp;·&nbsp; **[Stack](#stack)** &nbsp;·&nbsp; **[Projects](#projects)** &nbsp;·&nbsp; **[Path](#path)** &nbsp;·&nbsp; **[Contact](#contact)**
 
-<br>
-
-[**LinkedIn ↗**](https://www.linkedin.com/in/salah-eddine-4b0b89287/) &nbsp;&nbsp;|&nbsp;&nbsp; [**Email ↗**](mailto:azealg4@gmail.com) &nbsp;&nbsp;|&nbsp;&nbsp; [**Repositories ↗**](https://github.com/Salah6-9?tab=repositories)
+<sub>[LinkedIn](https://www.linkedin.com/in/salah-eddine-4b0b89287/) &nbsp;/&nbsp; [Email](mailto:salah.djilali.dev@gmail.com) &nbsp;/&nbsp; [Repositories](https://github.com/Salah6-9?tab=repositories)</sub>
 
 </div>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## `// about`
+## About
 
-### I like knowing how things work all the way down.
-
-> *Build it from scratch first. Then refactor it until it is reusable.*
-
-I am a **computer network technician** and a **computer science student** in my third year of five. My days sit between infrastructure and code, so I care about software that behaves well in a real network.
-
-On the programming side I work in **C++**, with a focus on object-oriented design, data structures and algorithms, and I build web backends with **Django**. I have solved over 200 problem-solving challenges across algorithm roadmaps.
+I am a **computer network technician** and a **computer science student** in my third year of five. I build at the meeting point of low-level **C++**, backend development with **Django**, and **network infrastructure monitoring**, and I like to understand how things work all the way down.
 
 | | |
 |:--|:--|
-| `building` | A modular C++ utility library and a network monitoring platform |
-| `learning` | Object-oriented design, data structures and algorithms, network systems |
-| `ask me about` | C++, Django, Linux networking, algorithm design |
+| **Building** | A modular C++ utility library and a network monitoring platform |
+| **Learning** | Object-oriented design, data structures and algorithms, network systems |
+| **Practicing** | 200+ problem-solving challenges across algorithm roadmaps |
+| **Ask me about** | C++, Django, Linux networking, algorithm design |
 
-```cpp
-struct Salah {
-  string role    = "Network Technician & CS Student";
-  string focus[] = {
-    "C++ / OOP",
-    "Data Structures & Algorithms",
-    "Django Backend",
-    "Linux Networking"
-  };
-  int    solved  = 200;  // and counting
-  string status  = "always learning, always building";
-};
-```
+<div align="center">
+<img src="assets/code.svg" alt="Animated C++ snippet that describes my profile" width="100%">
+</div>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## `// stack`
-
-### Tools I work with.
+## Stack
 
 | | |
 |:--|:--|
-| **Languages** | `C++` &nbsp; `Python` &nbsp; `C#` &nbsp; `JavaScript` &nbsp; `HTML` &nbsp; `CSS` |
-| **Frameworks** | `Django` &nbsp; `Tailwind CSS` |
-| **Tools** | `Linux` &nbsp; `Git` &nbsp; `GitHub` &nbsp; `Make` &nbsp; `VS Code` |
-| **Concepts** | `OOP` &nbsp; `Data Structures` &nbsp; `Algorithms` &nbsp; `File I/O` &nbsp; `Network Monitoring` |
+| **Languages** | `C++` `Python` `C#` `JavaScript` `HTML` `CSS` |
+| **Frameworks** | `Django` `Tailwind CSS` |
+| **Tools** | `Linux` `Git` `GitHub` `Make` `VS Code` |
+| **Concepts** | `OOP` `Data Structures` `Algorithms` `File I/O` `Network Monitoring` |
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## `// projects`
-
-### Things I have built.
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🧱 [CPP-MyLib-Utility-Library](https://github.com/Salah6-9/CPP-MyLib-Utility-Library)
-A modular C++ utility library built and refactored from scratch. Split into focused namespaces and compiled as a static library through a Makefile-driven build.
+**[CPP-MyLib-Utility-Library](https://github.com/Salah6-9/CPP-MyLib-Utility-Library)**
 
-`math` `strings` `matrices` `dates` `file I/O` `and more`
+A modular C++ utility library, split into namespaces (math, strings, matrices, dates, file I/O and more) and built as a static library with a Makefile.
 
-**C++** · Static Library · Makefile
+`C++` `Static Library` `Makefile`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🏦 [CPP-Bank-Management-System](https://github.com/Salah6-9/CPP-Bank-Management-System)
-Console client management with file-persisted records, deposits and withdrawals, full CRUD and user permission control, built on my own reusable library.
+**[CPP-Bank-Management-System](https://github.com/Salah6-9/CPP-Bank-Management-System)**
 
-**C++** · File I/O · CRUD
+Console client management with file-persisted records, deposits, withdrawals, full CRUD and user permission control, built on my own library.
+
+`C++` `File I/O` `CRUD`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🌐 netwerk-manager-django `private`
-A network monitoring and fault-tracking platform with a real-time dashboard, device history tracking and anomaly alerting.
+**netwerk-manager-django** &nbsp;<sub>private</sub>
 
-**Django** · Tailwind CSS · Real-time dashboard
+A network monitoring and fault-tracking platform with a real-time dashboard, device history and anomaly alerting.
+
+`Django` `Tailwind CSS` `Real-time dashboard`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🧮 [Algorithms & Data Structures, Level 5](https://github.com/Salah6-9/Cpp-Algorithms-Problem-Solving-Level-5)
+**[Algorithms & Data Structures, Level 5](https://github.com/Salah6-9/Cpp-Algorithms-Problem-Solving-Level-5)**
+
 Custom data structure implementations and projects in C++, plus solutions to advanced algorithm problems.
 
-**C++** · Data Structures · Algorithms
+`C++` `Data Structures` `Algorithms`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[CPP-ATM-System](https://github.com/Salah6-9/CPP-ATM-System)**
+
+An ATM simulator for withdrawals, deposits and balance checks, backed by `Client.txt` and `Users.txt`.
+
+`C++` `File I/O`
+
+</td>
+<td width="50%" valign="top">
+
+**[Cpp-Calculator-OOP](https://github.com/Salah6-9/Cpp-Calculator-OOP)**
+
+A calculator that demonstrates encapsulation, state management and reusable class design.
+
+`C++` `OOP`
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>More projects</b> &nbsp;<sub>(7)</sub></summary>
+<summary>More projects</summary>
 
 <br>
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| [CPP-ATM-System](https://github.com/Salah6-9/CPP-ATM-System) | ATM simulator for withdrawals, deposits and balance checks, backed by `Client.txt` and `Users.txt` | `C++` |
-| [Cpp-Calculator-OOP](https://github.com/Salah6-9/Cpp-Calculator-OOP) | Calculator showing encapsulation, state management and reusable class design | `C++` |
 | [bank-system-oop](https://github.com/Salah6-9/bank-system-oop) | Bank system built with an object-oriented design | `C++` |
 | [CPP-Math-Quiz-Game](https://github.com/Salah6-9/CPP-Math-Quiz-Game) | Console math quiz with difficulty levels and randomized questions | `C++` |
 | [CPP-Stone-Paper-Scissors-Game](https://github.com/Salah6-9/CPP-Stone-Paper-Scissors-Game) | First project of my roadmap: enums, structs and game-loop logic | `C++` |
@@ -121,33 +120,24 @@ Custom data structure implementations and projects in C++, plus solutions to adv
 
 </details>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## `// path`
+## Path
 
-### How my work has grown.
-
-| `01` | `02` | `03` | `04` | `05` |
+| 01 | 02 | 03 | 04 | 05 |
 |:--|:--|:--|:--|:--|
-| **C++ fundamentals** | **File I/O and CRUD** | **A reusable library** | **OOP and data structures** | **Backend and networks** |
-| Console games with enums, structs and game loops | Bank and ATM systems that keep their data on disk | MyLib, built as a static library with a Makefile | Custom structures and Level 5 algorithm problems | A Django platform that monitors network devices |
+| **C++ fundamentals** | **File I/O and CRUD** | **Reusable library** | **OOP and data structures** | **Backend and networks** |
+| Console games, enums, structs | Bank and ATM systems | MyLib static library | Level 5 algorithms | Django monitoring platform |
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="">
 
-## `// contact`
+## Contact
 
-### Let's talk about C++, Django or networks.
-
-I am open to collaboration and learning opportunities.
+Open to collaboration and learning opportunities. Happy to talk about C++, Django and network systems.
 
 | | |
 |:--|:--|
-| `email` | [azealg4@gmail.com](mailto:azealg4@gmail.com) |
-| `linkedin` | [salah-eddine-4b0b89287](https://www.linkedin.com/in/salah-eddine-4b0b89287/) |
-| `github` | [Salah6-9](https://github.com/Salah6-9) |
-
-<br>
-
-<div align="center">
-<sub>always learning, always building</sub>
-</div>
+| **Email** | [salah.djilali.dev@gmail.com](mailto:salah.djilali.dev@gmail.com) |
+| **University** | [s.djilali.inf@lagh_univ.dz](mailto:s.djilali.inf@lagh_univ.dz) |
+| **LinkedIn** | [salah-eddine-4b0b89287](https://www.linkedin.com/in/salah-eddine-4b0b89287/) |
+| **GitHub** | [Salah6-9](https://github.com/Salah6-9) |
